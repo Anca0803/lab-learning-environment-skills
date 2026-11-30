@@ -6,9 +6,19 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
+## Core path
+
+1. Choose the client where you will install the skills.
+2. Create the three skill folders.
+3. Write one `SKILL.md` for each brief.
+4. Test each skill with one real or plausible input.
+5. Record the trigger phrase, output, and one improvement.
+
 ## Learning Goal
 
 You will author three small reflection skills for your coding assistant and prove each one can run once on a real or plausible learning moment.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must write, run, test, and explain your own code.
 
 ## Working Context
 
@@ -165,3 +175,61 @@ Before you submit:
 
 - Add a fourth reflection skill of your own (for example a “prep before asking for help” ritual)
 - Tighten one `description` using guidance from [agentskills.io](https://agentskills.io/) / [llms.txt](https://agentskills.io/llms.txt)
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Keep each skill narrow
+
+Post-task Retro handles completed work. Error Autopsy handles active failures. Weekly Skill Review handles multiple notes.
+
+### Tip 2: Test positive and negative triggers
+
+For each skill, record one phrase that should activate it and one phrase that should not activate it.
+
+<details>
+<summary>Starter template</summary>
+
+```markdown
+---
+name: skill-name
+description: Activate this skill when the user needs one clear outcome.
+---
+
+# Skill name
+
+## Steps
+
+1. State the input.
+2. Perform one bounded action.
+3. Return the required output.
+
+## Boundaries
+
+- State what this skill does not handle.
+```
+
+</details>
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

@@ -1,6 +1,6 @@
 ---
 name: weekly-skill-review
-description: Turns several learning notes (post-task retros, error autopsies, lab reflections, a learning log) into a short weekly brief. It groups them into 2-4 themes, picks one deliberate practice focus for next week with 1-3 drills, and lists the themes parked for later. Use it at the end of a week or module, for a "Friday review" or "before next sprint", or whenever the user wants a weekly review, deliberate practice, learning themes, to synthesize retros, to see which patterns keep showing up, or to decide what to practice next from their own notes. Do not use it for a retro on one finished task (use Post-Task Retro), diagnosing one failure (use Error Autopsy), task planning, scheduling, or building a curriculum with no notes from the user.
+description: Turns several learning notes (post-task retros, error autopsies, lab reflections, a learning log) into a short weekly brief. It groups them into 2-4 themes, picks one deliberate practice focus for next week with 1-3 drills, and lists the themes parked for later. Use it at the end of a week or module, for a "Friday review" or "before next sprint", or whenever the user wants a weekly review, deliberate practice, learning themes, to synthesize retros, to see which patterns keep showing up, or to decide what to practice next from their own notes. Do not use it for a retro on one finished task (use post-task-retro), diagnosing one failure (use error-autopsy), task planning, scheduling, or building a curriculum with no notes from the user.
 ---
 
 # Weekly Skill Review
@@ -18,7 +18,7 @@ Turn scattered retros and error notes into one deliberate-practice plan for next
 2. **Re-read for patterns.** Look for repeated blockers, wins, and signs of time or emotional pressure. Ignore how well the notes are written.
 3. **Cluster into 2-4 themes.** Name each theme in plain language and note briefly which notes support it.
 4. **Pick one practice focus.** Prefer a theme that comes up often and can improve with a small drill. Make it measurable enough that the user can notice progress.
-5. **Define the practice.** Give 1-3 concrete actions, such as when to run Post-Task Retro or Error Autopsy, a constraint, or a check.
+5. **Define the practice.** Give 1-3 concrete actions, such as when to run post-task-retro or error-autopsy, a constraint, or a check.
 6. **Park the rest.** List the deferred themes explicitly, so it is clear they are postponed, not failing.
 
 ## Output format

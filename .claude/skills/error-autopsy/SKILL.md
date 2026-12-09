@@ -1,6 +1,6 @@
 ---
 name: error-autopsy
-description: Runs a structured error autopsy on one concrete failure. It captures the symptom, ranks 2-3 hypotheses, picks the smallest check, then gives the root cause and fix in one line each. Use it when something broke and the user wants to understand why, for example with bugs, failed runs, failing tests, stack traces, tracebacks, red CI, broken installs, "it worked yesterday", "this broke and I don't know why", "help me debug", "what does this error mean", "why is this failing", or a request for an autopsy or root cause. Do not use it for feature work with no failure, style or refactor requests, broad architecture debates with no concrete symptom, learning notes on finished work (use Post-Task Retro), or multi-day synthesis (use Weekly Skill Review).
+description: Runs a structured error autopsy on one concrete failure. It captures the symptom, ranks 2-3 hypotheses, picks the smallest check, then gives the root cause and fix in one line each. Use it when something broke and the user wants to understand why, for example with bugs, failed runs, failing tests, stack traces, tracebacks, red CI, broken installs, "it worked yesterday", "this broke and I don't know why", "help me debug", "what does this error mean", "why is this failing", or a request for an autopsy or root cause. Do not use it for feature work with no failure, style or refactor requests, broad architecture debates with no concrete symptom, learning notes on finished work (use post-task-retro), or multi-day synthesis (use weekly-skill-review).
 ---
 
 # Error Autopsy
@@ -11,7 +11,7 @@ Turn a failure into a short, reusable diagnostic pattern: hypothesize, check the
 - Normal build work with no error to investigate.
 - Style or refactor requests unrelated to a failure.
 - "What's wrong with our system" debates with no concrete symptom.
-- Clustering many past errors: use Weekly Skill Review. Use this skill once per incident.
+- Clustering many past errors: use weekly-skill-review. Use this skill once per incident.
 
 ## Steps
 1. **Capture the symptom.** Restate what failed and the strongest observable signal: error message, exit code or wrong output. Ask for a missing paste only if diagnosis is blocked without it.

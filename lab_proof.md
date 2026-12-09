@@ -26,9 +26,25 @@ lab-learning-environment-skills\.claude\skills\
 └── weekly-skill-review\SKILL.md
 ```
 
+To make the skills easy to review (the `.claude` folder is hidden in some file browsers), the same three files are also at the root of this repo:
+
+- [`post-task-retro/SKILL.md`](post-task-retro/SKILL.md)
+- [`error-autopsy/SKILL.md`](error-autopsy/SKILL.md)
+- [`weekly-skill-review/SKILL.md`](weekly-skill-review/SKILL.md)
+
 Each file has YAML frontmatter with `name` and `description`, followed by the steps, the output format and the boundaries from its brief.
 
 **Evidence that the skills are installed and discovered:** `skills print screen.png`. In a new session, Claude Code lists all three skills from `~/.claude/skills`.
+
+## Lab steps completed
+
+| Step | What I did | Evidence |
+|---|---|---|
+| Step 1: Choose your stack and create the folder tree | Chose Claude Code (VS Code extension) and created `post-task-retro/`, `error-autopsy/` and `weekly-skill-review/` in `C:\Users\Anca\.claude\skills\` | `folder structure.png`, section 1 |
+| Step 2: Skill 1 — Post-task retro | Turned the brief into [`post-task-retro/SKILL.md`](post-task-retro/SKILL.md) (frontmatter + 5 steps + output format + boundaries). Kick-off test: finished a tiny task (`hello.py`), then asked "Done, it works. Before I move on, what should I remember from this?" without saying "retro". The skill loaded and produced the 4-part retro. | `post task retro.png`, example output 2 |
+| Step 3: Skill 2 — Error autopsy | Turned the brief into [`error-autopsy/SKILL.md`](error-autopsy/SKILL.md). Kick-off test: a real "Python was not found" error. The skill loaded, ran the smallest checks and found the root cause. | `error autopsy.png`, example output 1 |
+| Step 4: Skill 3 — Weekly skill review | Turned the brief into [`weekly-skill-review/SKILL.md`](weekly-skill-review/SKILL.md). Kick-off test: three short notes from this week. The skill loaded, clustered themes and picked one practice focus. | `weekly skills review.png`, example output 3 |
+| Step 5: Validate YAML and discovery | Checked that each file starts with `---` frontmatter containing `name` and `description`, opened a new session, and asked which skills are available. All three were listed and each one later loaded on its own. | `skills print screen.png` |
 
 ## 2. Test runs (one real input per skill)
 
@@ -94,9 +110,11 @@ All three tests ran in one Claude Code session, on a real problem that came up d
 | error-autopsy | "This broke and I don't know why: …" | "Write a quick retro on what we just finished." (the work is done and nothing is broken) |
 | weekly-skill-review | "It's the end of the week. Here are my notes, what should I practise next week?" | "Explain this error and fix it." (one open error, not a week of notes) |
 
-## 4. What I changed in a description so it would trigger correctly
+## 4. What I changed in each description so it would trigger correctly
 
-In `post-task-retro`, I changed "debug session" to "a debug session **once the fix works**" and replaced "Error Autopsy" / "Weekly Skill Review" with the exact skill names (`error-autopsy`, `weekly-skill-review`), so the retro does not fire while a bug is still open and the agent knows exactly which skill to send the user to.
+- **post-task-retro:** I changed "debug session" to "a debug session **once the fix works**" and replaced "Error Autopsy" / "Weekly Skill Review" with the exact skill names (`error-autopsy`, `weekly-skill-review`), so the retro does not fire while a bug is still open and the agent knows exactly which skill to send the user to.
+- **error-autopsy:** I replaced "Post-Task Retro" / "Weekly Skill Review" with the exact skill names and kept concrete phrases users really type, such as "this broke and I don't know why" and "why is this failing", so it loads on a pasted error even when the user never says "autopsy" (this is the phrase that triggered it in my test).
+- **weekly-skill-review:** I replaced "Post-Task Retro" / "Error Autopsy" with the exact skill names and listed "end of a week", "Friday review" and "what to practice next", so one fresh retro or error goes to the other two skills and only a set of notes triggers the weekly review.
 
 **Hardest description:** `post-task-retro`. It has to trigger without the word "retro" (e.g. "what should I remember from this?"), but stay quiet mid-task and not compete with `error-autopsy`, because "debug session" fits both skills.
 
@@ -112,6 +130,28 @@ In `post-task-retro`, I changed "debug session" to "a debug session **once the f
 ## 7. Insight about how I learn
 
 My mistakes this week weren't in the code, but in assumptions about the environment (paths, folders, which program runs). Writing a retro right after the fix turned a lost hour into a one-line rule I can reuse.
+
+## Screenshots
+
+**Skills discovered in a new session**
+
+![Skills listed in Claude Code](skills%20print%20screen.png)
+
+**Folder structure**
+
+![Skill folders](folder%20structure.png)
+
+**error-autopsy loaded on a real error**
+
+![error-autopsy run](error%20autopsy.png)
+
+**post-task-retro loaded after a finished task**
+
+![post-task-retro run](post%20task%20retro.png)
+
+**weekly-skill-review loaded on a week of notes**
+
+![weekly-skill-review run](weekly%20skills%20review.png)
 
 ## AI use
 
